@@ -1,8 +1,8 @@
 <a href="https://github.com/jagguvarma15"><img src="assets/hero.svg" width="100%" alt="Jagadesh Varma - AI Engineer. Agents, MCP, LLM systems."></a>
 
-**Jagadesh Varma** | **United States** | **AI Engineer** | **Agents · MCP · LLM Systems**
 
-Building production-grade AI agents, MCP tooling, and high-throughput LLM inference pipelines.
+
+<b> Building production-grade AI agents, MCP tooling, and high-throughput LLM inference pipelines.</b>
 
 ## Ongoing Projects
 
