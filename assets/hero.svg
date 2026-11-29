@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="318" viewBox="0 0 840 318" role="img" aria-label="Jagadesh Varma - AI Engineer. Agents, MCP, LLM systems.">
+  <style>
+    .m{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+    .name{font:700 34px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#ffffff;letter-spacing:-.5px}
+    .cursor{animation:blink 1.1s steps(1) infinite}
+    @keyframes blink{50%{opacity:0}}
+    @media (prefers-reduced-motion: reduce){.cursor{animation:none}}
+  </style>
+  <rect x=".5" y=".5" width="839" height="317" rx="10" fill="#0d1117" stroke="#30363d"/>
+  <path d="M.5 38.5h839" stroke="#21262d"/>
+  <circle cx="24" cy="20" r="5.5" fill="#30363d"/><circle cx="44" cy="20" r="5.5" fill="#30363d"/><circle cx="64" cy="20" r="5.5" fill="#f5c518"/>
+  <text x="420" y="24" text-anchor="middle" fill="#8b949e" style="font:12px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">jagguvarma15 ~ batman</text>
+  <text x="36" y="92" class="name">Jagadesh Varma</text>
+  <text x="36" y="120" class="m" fill="#8b949e">AI Engineer  /  United States  /  Agents, MCP, LLM systems</text>
+  <text x="36" y="168" class="m"><tspan fill="#f5c518">$</tspan><tspan fill="#e6edf3"> batman status</tspan></text>
+  <text y="204" class="m">
+    <tspan x="36" fill="#8b949e">T41</tspan>
+    <tspan x="84" fill="#e6edf3">add retry budget to the tool router</tspan>
+    <tspan x="470" fill="#3fb950">PR opened</tspan>
+    <tspan x="600" fill="#8b949e">ci green</tspan></text>
+  <text y="230" class="m">
+    <tspan x="36" fill="#8b949e">T42</tspan>
+    <tspan x="84" fill="#e6edf3">stream partial results from MCP gateway</tspan>
+    <tspan x="470" fill="#f5c518">working</tspan>
+    <tspan x="600" fill="#8b949e">12m in</tspan></text>
+  <text y="256" class="m">
+    <tspan x="36" fill="#8b949e">T43</tspan>
+    <tspan x="84" fill="#e6edf3">bump vLLM and re-run latency evals</tspan>
+    <tspan x="470" fill="#f85149">blocked</tspan>
+    <tspan x="600" fill="#8b949e">needs 1 answer</tspan></text>
+  <text x="36" y="292" class="m" fill="#f5c518">$</text>
+  <rect class="cursor" x="54" y="279" width="9" height="17" fill="#e6edf3"/>
+</svg>
