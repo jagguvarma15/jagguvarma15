@@ -17,5 +17,5 @@
   <text class="body mute" x="20" y="127">worktree, then opens the PR. People</text>
   <text class="body mute" x="20" y="146">merge.</text>
   <circle cx="25" cy="172" r="5" fill="#3178c6"/><text class="meta mute" x="36" y="176">TypeScript</text>
-  <text class="meta mute" x="280" y="176" text-anchor="end">40 commits this year</text>
+  <text class="meta mute" x="280" y="176" text-anchor="end">71 commits this year</text>
 </svg>
