@@ -15,5 +15,5 @@
   <text class="body mute" x="20" y="89">AI/ML papers and their signals to</text>
   <text class="body mute" x="20" y="108">separate breakthrough from noise.</text>
   <circle cx="25" cy="172" r="5" fill="#3572A5"/><text class="meta mute" x="36" y="176">Python</text>
-  <text class="meta mute" x="280" y="176" text-anchor="end">2,581 commits this year</text>
+  <text class="meta mute" x="280" y="176" text-anchor="end">2,625 commits this year</text>
 </svg>
