@@ -7,7 +7,7 @@
 ## Ongoing Projects
 
 <p>
-  <a href="https://github.com/jagguvarma15/batman"><img src="assets/card-batman.svg" width="32.5%" alt="batman - Proactive coding agent that works requests in its own Claude session and opens the PR"></a>
+  <a href="https://github.com/jagguvarma15/batman"><img src="assets/card-batman.svg" width="32.5%" alt="StoXastic - Proactive coding agent that works requests in its own Claude session and opens the PR"></a>
   <a href="https://github.com/jagguvarma15/researchscout"><img src="assets/card-researchscout.svg" width="32.5%" alt="researchscout - Scores, clusters and summarizes new AI/ML papers"></a>
   <a href="https://github.com/jagguvarma15/agent-scaffold"><img src="assets/card-agent-scaffold.svg" width="32.5%" alt="agent-scaffold - Turns markdown agent specs into runnable agent projects"></a>
 </p>
@@ -59,7 +59,7 @@
 - <sub>🎯 **[Unified-M](https://github.com/jagguvarma15/Unified-M)** - Fuses MMM, incrementality & attribution into one marketing-measurement source of truth</sub>
 - <sub>⚡ **[GoFuncs](https://github.com/jagguvarma15/GoFuncs)** - Distributed function execution platform for Go</sub>
 - <sub>🖥️ **[System-Monitor](https://github.com/jagguvarma15/System-Monitor)** - Configurable real-time system monitoring tool built in Rust</sub>
-- <sub>🦇 **[batman](https://github.com/jagguvarma15/batman)** - Proactive coding agent: turns authorized requests into tickets, works each in its own Claude session & opens the PR</sub>
+- <sub>🦇 **[StoXastic](https://github.com/jagguvarma15/stoxastic)** - Proactive coding agent: turns authorized requests into tickets, works each in its own Claude session & opens the PR</sub>
 - <sub>💊 **[Drug-Drug-Interaction-Agent](https://github.com/jagguvarma15/Drug-Drug-Interaction-Agent)** - Drug-interaction analysis agent with RAG, clinical APIs & LangGraph</sub>
 - <sub>💼 **[Zoe-AI](https://github.com/jagguvarma15/Zoe-AI)** - Business agent with semantic retrieval, LoRA-tuned LLMs & guardrails</sub>
 - <sub>💡 **[ThinkLife](https://github.com/jagguvarma15/ThinkLife)** - Nonprofit project (migrated to Think Round, Inc.)</sub>
